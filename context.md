@@ -1,6 +1,6 @@
 # Context: Botswana thesis funding
 
-Last updated 21 Nov 2026. Grant data was first checked on 4 Nov 2026, deadlines were rechecked on 10 Nov 2026, and on 11 Nov 2026 every row got an eligibility check and about 60 new grants were added from Sweden, Europe, the USA and Africa. On 20-21 Nov 2026, 100 more were added: international internships, research and expedition grants, zoo and society grants, compute and data credits, Swedish chambers abroad and nobility funds.
+Last updated 25 Nov 2026. Grant data was first checked on 4 Nov 2026, deadlines were rechecked on 10 Nov 2026, and on 11 Nov 2026 every row got an eligibility check and about 60 new grants were added from Sweden, Europe, the USA and Africa. On 20-21 Nov 2026, 100 more were added: international internships, research and expedition grants, zoo and society grants, compute and data credits, Swedish chambers abroad and nobility funds.
 
 ## Goal
 
@@ -47,7 +47,7 @@ Each grant we apply for gets its own folder named after it, holding `ansokan.md`
 
 ## The workbook (`stipendier.xlsx`)
 
-- **`Stipends` sheet:** 236 grants and internships that are open, upcoming, rolling or undated.
+- **`Stipends` sheet:** 239 grants and internships that are open, upcoming, rolling or undated.
 - **`Passed` sheet:** 61 grants whose next round is too late for this thesis, kept for reference and follow-up projects.
 - **`Notes` sheet:** profile, verdict legend, assumptions and caveats.
 
@@ -75,16 +75,16 @@ Formatting: rows marked "Not eligible" are struck through in grey and sorted to 
 
 Membership prices found: ST student free; Sveriges Ingenjörer student 180 SEK/year; Animal Behavior Society student USD 40/year; American Society of Mammalogists student USD 25/year; Sigma Xi student USD 50/year + USD 20 initiation (optional). Studentlund (needed for nation funds and AF) doesn't publish its fee online, so ask a nation.
 
-Verdict counts on 21 Nov 2026:
+Verdict counts on 25 Nov 2026:
 
 | Verdict | Stipends | Passed |
 |---|---:|---:|
 | Applied | 2 | 0 |
-| Both | 113 | 0 |
+| Both | 115 | 0 |
 | Axel only | 11 | 0 |
 | Gustaf only | 1 | 0 |
 | If you join first | 26 | 0 |
-| Unclear - ask | 46 | 1 |
+| Unclear - ask | 47 | 1 |
 | Timing doesn't fit | 2 | 48 |
 | Via EfA only | 4 | 1 |
 | Not eligible | 31 | 11 |
@@ -118,6 +118,13 @@ Verdict counts on 21 Nov 2026:
 - Mostly small Swedish study-abroad and essay stipends (Sambla, Trygga, Finansis, Morebanker, Likvidum, Bilora, Plus1, Advisa; 5,000-10,000 SEK each). Your Botswana thesis term counts as a full-time term abroad while registered at LU, so say that.
 - Plus the Heidelberg Laureate Forum (open to 11 Feb 2027), Gates Cambridge and Clarendon (only if you want a UK degree), the Japan travel grants that open 1 Dec (Sverige-Japan, Sasakawa; only with OIST/NII), and three weak fits (Kinship, Internet Society, MCW Global).
 - Checked and not eligible: Handelsbanken's Nov/Dec funds (Arne Andersson, Irene & Bo Adolfsson: local only), Sveriges Ingenjörers understödsfond (needs 6 months' membership), Blueberry (own students only), economics-only thesis stipends (KreditKompass, Zensum, Kreditkort24 etc.), ATBC seed grant (closed 6 Oct).
+
+## Added 25 Nov 2026: 3 more (Last checked "25 Nov 2026")
+
+- **EGU27 Roland Schlich travel support** (1 Dec 2026, 13:00 CET): needs an abstract by the same time; you must present in person in Vienna in April, during the Botswana term.
+- **Monash EIH Emerging Research Leader Fellowship** (7 Dec 2026): ecological modelling + conservation + AI, up to AUD 12,000 travel; aimed at early-career researchers, so email eih-fit@monash.edu first.
+- **SatCen traineeship** (rolling): EU geospatial/imagery-analysis traineeship in Madrid for final-year students and new graduates.
+- The eligible Nov-Dec pool is close to exhausted. Checked and not eligible or not useful: DAAD RISE Germany (North American/UK/Irish students only), NATO and NCIA internships (closed in spring), EUSPA traineeships (next call early 2027), IIASA YSSP (PhD only, 10 Jan 2027), Kupcinet-Getz (undergraduates), SASUF+ fieldwork stipend (South Africa only, closed 15 Oct), SCCS Cambridge round 2 (attendance only, no money), Wildlife Acoustics grants (next round Feb 2027), Finansvalp/Kreditio/Brixo (economics or SEO theses only), Vital Impacts (photography), and aggregator Dec deadlines limited to Latin American, African or Ugandan nationals.
 
 ## Known limitations
 
